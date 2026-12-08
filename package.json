@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "High-speed T3Code & Orca style Git, Branch, Worktree, Diff, and One-Click PR cockpit plugin for Antigravity.",
+  "description": "High-speed native Git workbench plugin for Antigravity: real-time diffs, branch & worktree switching, checkpoints, and one-click Commit/Push/PR.",
   "author": "rikfish163-rgb <https://github.com/rikfish163-rgb>",
   "homepage": "https://github.com/rikfish163-rgb/git-cockpit#readme",
   "repository": {

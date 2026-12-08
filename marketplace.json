@@ -9,11 +9,11 @@
       "name": "git-cockpit",
       "displayName": "Git Cockpit",
       "version": "1.0.0",
-      "description": "High-speed Git, branch, worktree, hunk diff, and one-click Commit/Push/PR cockpit inspired by T3 Code and Orca.",
+      "description": "High-speed native Git workbench for Antigravity: real-time diffs, branch & worktree switching, checkpoints, and one-click Commit/Push/PR.",
       "source": {
         "source": "url",
         "url": "https://github.com/rikfish163-rgb/git-cockpit/releases/download/v1.0.0/git-cockpit.zip",
-        "sha256": "f54ef78d68023d506afce8e56180f3d2e1a7d155e7e21043048ee44f229e1005"
+        "sha256": "1a8fb5bb76272659b48d6d89f4e265cbe52a30c53667a2c2d141e35bcd8520bc"
       }
     }
   ]

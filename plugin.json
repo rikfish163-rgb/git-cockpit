@@ -2,7 +2,7 @@
   "name": "git-cockpit",
   "displayName": "Git Cockpit",
   "version": "1.0.0",
-  "description": "High-speed Git, branch, worktree, hunk diff, and one-click Commit/Push/PR cockpit inspired by T3 Code and Orca.",
+  "description": "High-speed native Git workbench for Antigravity: real-time diffs, branch & worktree switching, checkpoints, and one-click Commit/Push/PR.",
   "author": {
     "name": "rikfish163-rgb",
     "url": "https://github.com/rikfish163-rgb"
