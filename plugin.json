@@ -1,0 +1,21 @@
+{
+  "name": "git-cockpit",
+  "displayName": "Git Cockpit",
+  "version": "1.0.0",
+  "description": "High-speed Git, branch, worktree, hunk diff, and one-click Commit/Push/PR cockpit inspired by T3 Code and Orca.",
+  "author": {
+    "name": "rikfish163-rgb",
+    "url": "https://github.com/rikfish163-rgb"
+  },
+  "homepage": "https://github.com/rikfish163-rgb/git-cockpit#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rikfish163-rgb/git-cockpit"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Git Cockpit to inspect the current repository status, branches, and diff",
+    "Create an isolated Git worktree for a new feature branch and start working on it",
+    "Review my current changes, draft a commit message, push, and open a pull request"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "git-cockpit",
+  "owner": {
+    "name": "rikfish163-rgb",
+    "url": "https://github.com/rikfish163-rgb"
+  },
+  "plugins": [
+    {
+      "name": "git-cockpit",
+      "displayName": "Git Cockpit",
+      "version": "1.0.0",
+      "description": "High-speed Git, branch, worktree, hunk diff, and one-click Commit/Push/PR cockpit inspired by T3 Code and Orca.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rikfish163-rgb/git-cockpit/releases/download/v1.0.0/git-cockpit.zip",
+        "sha256": "f54ef78d68023d506afce8e56180f3d2e1a7d155e7e21043048ee44f229e1005"
+      }
+    }
+  ]
+}
